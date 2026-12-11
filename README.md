@@ -34,7 +34,17 @@ You need [Miniforge](https://github.com/conda-forge/miniforge), a free installer
 
 Double-click **`Start.command`** in the project folder.
 
-The first time, macOS may say it can't be opened because it comes from an unidentified developer. Right-click it (or Control-click), choose **Open**, then **Open** again. After that, a double-click works.
+The first time, macOS blocks it with **"Start.command" Not Opened** ("Apple could not verify… is free of malware"), because it was downloaded from the internet and isn't signed. To allow it:
+
+1. Click **Done** (not Move to Trash).
+2. Open **System Settings → Privacy & Security**, scroll down to **Security**, and click **Open Anyway** next to the message about `Start.command`. This button appears for about an hour after the blocked attempt.
+3. Confirm with your password or Touch ID, then double-click `Start.command` again and choose **Open** if asked.
+
+After that, a double-click works. Alternatively, run this once in Terminal to remove the "downloaded" flag from the folder:
+
+```
+xattr -dr com.apple.quarantine ~/Downloads/snapchat-memories-importer-main
+```
 
 Or start it from Terminal:
 
