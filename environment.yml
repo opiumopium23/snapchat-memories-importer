@@ -1,0 +1,12 @@
+name: snapchat-memories
+channels:
+  - conda-forge
+dependencies:
+  - python=3.14
+  - tk
+  - pillow
+  - exiftool
+  - ffmpeg
+  - pip
+  - pip:
+      - pyexiftool

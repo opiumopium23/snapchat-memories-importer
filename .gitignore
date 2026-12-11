@@ -1,0 +1,9 @@
+# Allowlist: everything is ignored except the files listed below.
+*
+!.gitignore
+!README.md
+!LICENSE
+!environment.yml
+!snapchat_memories.py
+!snapchat_memories_gui.py
+!Start.command
